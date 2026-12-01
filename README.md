@@ -3,7 +3,7 @@
 **When and where does traffic congestion peak in Saudi cities?**
 A data analysis project using Excel, Power Query and Power BI on hourly TomTom traffic data for five Saudi cities (Jul – Dec 2023).
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## The question
 - **Where?** Which of the five cities is most congested?
@@ -38,12 +38,12 @@ Stagger end-of-work hours in Riyadh, Sunday to Thursday, starting with Thursday,
 Five months of data only, many zero readings in Makkah and Madinah, and the index measures congestion relative to each city’s free flow, not traffic volume.
 
 ## Files
-| Folder | Content |
+| File | Content |
 |---|---|
-| `data/` | Cleaned data with Raw, Clean, Cleaning Log, Data Dictionary and Source sheets |
-| `dashboard/` | Power BI file (.pbix) |
-| `presentation/` | Project presentation (PDF) |
-| `images/` | Dashboard screenshot |
+| `Eman_Data.xlsx` | Cleaned data with Raw, Clean, Cleaning Log, Data Dictionary and Source sheets |
+| `Eman_Dashboard.pbix` | Power BI dashboard |
+| `Eman_Presentation.pdf` | Project presentation |
+| `dashboard.png` | Dashboard screenshot |
 
 ## Tools
 Microsoft Excel · Power Query · Power BI Desktop · DAX
